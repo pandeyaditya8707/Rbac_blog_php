@@ -1,0 +1,69 @@
+#--------------------------------------------------------------------
+# ENVIRONMENT
+#--------------------------------------------------------------------
+
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+
+app.baseURL = 'http://localhost:8080/'
+app.forceGlobalSecureRequests = false
+app.CSPEnabled = false
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+database.default.hostname = /tmp/mysql.sock
+database.default.database = rbac_db
+database.default.username = root
+database.default.password = 
+database.default.DBDriver = MySQLi
+database.default.DBPrefix =
+database.default.port = 0
+database.default.charset = utf8mb4
+database.default.DBCollat = utf8mb4_general_ci
+database.default.strictOn = false
+
+# Test database (for PHPUnit or testing)
+database.tests.hostname = /tmp/mysql.sock
+database.tests.database = rbac_test
+database.tests.username = root
+database.tests.password = 
+database.tests.DBDriver = MySQLi
+database.tests.DBPrefix =
+database.tests.charset = utf8mb4
+database.tests.DBCollat = utf8mb4_general_ci
+database.tests.port = 0
+database.tests.strictOn = false
+#--------------------------------------------------------------------
+# ENCRYPTION
+#--------------------------------------------------------------------
+
+# encryption.key =
+
+#--------------------------------------------------------------------
+# SESSION
+#--------------------------------------------------------------------
+
+session.driver = 'CodeIgniter\Session\Handlers\FileHandler'
+session.savePath = ''
+
+#--------------------------------------------------------------------
+# LOGGER
+#--------------------------------------------------------------------
+
+logger.threshold = 4
+logger.path = WRITEPATH . 'logs/'
+
+#--------------------------------------------------------------------
+# OTHER SETTINGS
+#--------------------------------------------------------------------
+
+# Default timezone
+app.timezone = 'Asia/Kolkata'
+
+# Set debug mode
+app.debug = true

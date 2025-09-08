@@ -1,0 +1,1033 @@
+CRITICAL - 2025-09-04 05:48:11 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/blogs/edit/1]
+in APPPATH/Views/admin/blogs/edit.php on line 111.
+ 1 APPPATH/Views/admin/blogs/edit.php(111): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', '/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php', 111)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/blogs/edit', [], true)
+ 5 APPPATH/Controllers/Admin/Blogs.php(104): view('admin/blogs/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->edit('1')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 05:48:13 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/blogs/edit/1]
+in APPPATH/Views/admin/blogs/edit.php on line 111.
+ 1 APPPATH/Views/admin/blogs/edit.php(111): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', '/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php', 111)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/blogs/edit', [], true)
+ 5 APPPATH/Controllers/Admin/Blogs.php(104): view('admin/blogs/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->edit('1')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 06:15:39 --> ErrorException: Undefined variable $authors
+[Method: GET, Route: admin/blogs/create]
+in APPPATH/Views/admin/blogs/create.php on line 110.
+ 1 APPPATH/Views/admin/blogs/create.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $authors', '/Users/adityapandey/rbac_3/app/Views/admin/blogs/create.php', 110)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/blogs/create.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/blogs/create', [], true)
+ 5 APPPATH/Controllers/Admin/Blogs.php(43): view('admin/blogs/create', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->create()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 06:23:58 --> Exception: Serialization of 'CodeIgniter\HTTP\Files\UploadedFile' is not allowed
+[Method: POST, Route: admin/blogs/store]
+in [no active file] on line 0.
+ 1 [internal function]: session_write_close()
+CRITICAL - 2025-09-04 06:26:12 --> Exception: Serialization of 'CodeIgniter\HTTP\Files\UploadedFile' is not allowed
+[Method: POST, Route: admin/blogs/store]
+in [no active file] on line 0.
+ 1 [internal function]: session_write_close()
+ERROR - 2025-09-04 06:26:30 --> Blog Update Failed - Model Errors: {"slug":"The slug field must contain a unique value."}
+CRITICAL - 2025-09-04 09:20:35 --> ValueError: strpos(): Argument #3 ($offset) must be contained in argument #1 ($haystack)
+[Method: POST, Route: admin/blogs/update/7]
+in SYSTEMPATH/Validation/Validation.php on line 969.
+ 1 SYSTEMPATH/Validation/Validation.php(969): strpos('required|min_length[3]|max_length[255]]', '|', 40)
+ 2 SYSTEMPATH/Validation/Validation.php(610): CodeIgniter\Validation\Validation->splitRules([...])
+ 3 SYSTEMPATH/Controller.php(182): CodeIgniter\Validation\Validation->setRules([...], [])
+ 4 SYSTEMPATH/Controller.php(136): CodeIgniter\Controller->setValidator([...], [])
+ 5 APPPATH/Controllers/Admin/Blogs.php(160): CodeIgniter\Controller->validate([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->update('7')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+ERROR - 2025-09-04 10:42:30 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:43:10 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:45:17 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:45:31 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:47:45 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:48:24 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:48:39 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:49:15 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', Array)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#9 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run(Array)
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', Array)
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#8 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#9 {main}
+CRITICAL - 2025-09-04 10:49:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: CLI, Route: db:table/users]
+in SYSTEMPATH/Database/BaseConnection.php on line 465.
+ 1 SYSTEMPATH/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FROM `rbac_db`')
+ 3 SYSTEMPATH/Commands/Database/ShowTableInfo.php(121): CodeIgniter\Database\BaseConnection->listTables()
+ 4 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\ShowTableInfo->run([...])
+ 5 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:table', [...])
+ 6 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+ 7 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 8 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2025-09-04 10:52:06 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(201): mysqli->real_connect(NULL, 'root', Object(SensitiveParameterValue), 'rbac_db', NULL, '/opt/homebrew/v...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 10:58:16 --> mysqli_sql_exception: Cannot truncate a table referenced in a foreign key constraint (`rbac_db`.`role_permissions`, CONSTRAINT `role_permissions_ibfk_1`) in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('TRUNCATE `roles...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('TRUNCATE `roles...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('TRUNCATE `roles...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2773): CodeIgniter\Database\BaseConnection->query('TRUNCATE `roles...', NULL, false)
+#4 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-04-160000_UpdateRbacSchema.php(50): CodeIgniter\Database\BaseBuilder->truncate()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\UpdateRbacSchema->up()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-09-04 11:00:02 --> mysqli_sql_exception: Referencing column 'user_id' and referenced column 'id' in foreign key constraint 'fk_user_roles_user_id' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('ALTER TABLE use...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE use...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE use...')
+#3 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-04-160000_UpdateRbacSchema.php(171): CodeIgniter\Database\BaseConnection->query('ALTER TABLE use...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\UpdateRbacSchema->up()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 11:00:02 --> mysqli_sql_exception: Referencing column 'role_id' and referenced column 'id' in foreign key constraint 'fk_user_roles_role_id' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('ALTER TABLE use...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE use...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE use...')
+#3 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-04-160000_UpdateRbacSchema.php(177): CodeIgniter\Database\BaseConnection->query('ALTER TABLE use...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\UpdateRbacSchema->up()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-04 11:00:02 --> mysqli_sql_exception: Referencing column 'assigned_by' and referenced column 'id' in foreign key constraint 'fk_user_roles_assigned_by' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('ALTER TABLE use...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE use...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE use...')
+#3 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-04-160000_UpdateRbacSchema.php(183): CodeIgniter\Database\BaseConnection->query('ALTER TABLE use...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\UpdateRbacSchema->up()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-09-04 11:01:49 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:01:52 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:01:54 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:02:04 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:02:17 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:04:18 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:05:11 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:05:16 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:05:18 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:06:00 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:06:47 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getAllUsersWithRoles
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Dashboard.php(45): CodeIgniter\Model->__call('getAllUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:08:21 --> Exception: Serialization of 'CodeIgniter\HTTP\Files\UploadedFile' is not allowed
+[Method: POST, Route: admin/blogs/store]
+in [no active file] on line 0.
+ 1 [internal function]: session_write_close()
+CRITICAL - 2025-09-04 11:10:04 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: admin/users]
+in APPPATH/Views/admin/users/index.php on line 118.
+ 1 APPPATH/Views/admin/users/index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', '/Users/adityapandey/rbac_3/app/Views/admin/users/index.php', 118)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/users/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/users/index', [], true)
+ 5 APPPATH/Controllers/Admin/Users.php(30): view('admin/users/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:10:17 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: admin/users]
+in APPPATH/Views/admin/users/index.php on line 118.
+ 1 APPPATH/Views/admin/users/index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', '/Users/adityapandey/rbac_3/app/Views/admin/users/index.php', 118)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/users/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/users/index', [], true)
+ 5 APPPATH/Controllers/Admin/Users.php(30): view('admin/users/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:10:28 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: admin/users]
+in APPPATH/Views/admin/users/index.php on line 118.
+ 1 APPPATH/Views/admin/users/index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', '/Users/adityapandey/rbac_3/app/Views/admin/users/index.php', 118)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/users/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/users/index', [], true)
+ 5 APPPATH/Controllers/Admin/Users.php(30): view('admin/users/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:10:40 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: admin/users]
+in APPPATH/Views/admin/users/index.php on line 118.
+ 1 APPPATH/Views/admin/users/index.php(118): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', '/Users/adityapandey/rbac_3/app/Views/admin/users/index.php', 118)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/users/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/users/index', [], true)
+ 5 APPPATH/Controllers/Admin/Users.php(30): view('admin/users/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:45:00 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/rbac-test]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/rbac_test/index', [], true)
+ 4 APPPATH/Controllers/Admin/RbacTest.php(63): view('admin/rbac_test/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:46:46 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolePermissions
+[Method: GET, Route: admin/rbac-test/generate-report]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/RbacTest.php(434): CodeIgniter\Model->__call('getRolePermissions', [...])
+ 2 APPPATH/Controllers/Admin/RbacTest.php(402): App\Controllers\Admin\RbacTest->getPermissionMatrix()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->generateReport()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:48:29 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolePermissions
+[Method: GET, Route: admin/rbac-test/generate-report]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/RbacTest.php(434): CodeIgniter\Model->__call('getRolePermissions', [...])
+ 2 APPPATH/Controllers/Admin/RbacTest.php(402): App\Controllers\Admin\RbacTest->getPermissionMatrix()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->generateReport()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:49:58 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolePermissions
+[Method: GET, Route: admin/rbac-test/generate-report]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/RbacTest.php(434): CodeIgniter\Model->__call('getRolePermissions', [...])
+ 2 APPPATH/Controllers/Admin/RbacTest.php(402): App\Controllers\Admin\RbacTest->getPermissionMatrix()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->generateReport()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:52:45 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolePermissions
+[Method: GET, Route: admin/rbac-test/generate-report]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/RbacTest.php(434): CodeIgniter\Model->__call('getRolePermissions', [...])
+ 2 APPPATH/Controllers/Admin/RbacTest.php(402): App\Controllers\Admin\RbacTest->getPermissionMatrix()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->generateReport()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 11:58:58 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolePermissions
+[Method: GET, Route: admin/rbac-test/generate-report]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/RbacTest.php(434): CodeIgniter\Model->__call('getRolePermissions', [...])
+ 2 APPPATH/Controllers/Admin/RbacTest.php(402): App\Controllers\Admin\RbacTest->getPermissionMatrix()
+ 3 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\RbacTest->generateReport()
+ 4 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\RbacTest))
+ 5 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:32:03 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:32:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:34:05 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:34:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:34:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:37:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:38:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:39:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:43:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:43:35 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:47:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:47:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:48:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:48:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:49:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:52:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:52:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:52:17 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:53:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:54:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:55:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 12:58:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 13:01:00 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 13:01:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-04 13:09:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')

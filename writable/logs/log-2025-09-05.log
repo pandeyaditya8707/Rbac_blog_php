@@ -1,0 +1,315 @@
+CRITICAL - 2025-09-05 04:52:32 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 04:59:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 04:59:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 04:59:33 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 04:59:34 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:01:05 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:03:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:03:39 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:46:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:52:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:54:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:54:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:56:10 --> Error: Call to undefined function form_open_multipart()
+[Method: GET, Route: admin/my-blogs/create]
+in APPPATH/Views/admin/my_blogs/create.php on line 31.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/create', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(52): view('admin/my_blogs/create', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->create()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:56:13 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 05:56:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/layout/main.php"
+[Method: GET, Route: admin/my-blogs]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/layout/main.php')
+ 2 SYSTEMPATH/View/View.php(242): CodeIgniter\View\View->render('admin/layout/main', [], true)
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/index', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(36): view('admin/my_blogs/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->index()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 06:01:14 --> Error: Call to undefined function form_open_multipart()
+[Method: GET, Route: admin/my-blogs/create]
+in APPPATH/Views/admin/my_blogs/create.php on line 29.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/create', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(52): view('admin/my_blogs/create', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->create()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 06:02:31 --> Error: Call to undefined function form_open_multipart()
+[Method: GET, Route: admin/my-blogs/create]
+in APPPATH/Views/admin/my_blogs/create.php on line 29.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/create', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(52): view('admin/my_blogs/create', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->create()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 06:04:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/dashboard/view_blog.php"
+[Method: GET, Route: admin/dashboard/view-blog/5]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/dashboard/view_blog.php')
+ 2 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/dashboard/view_blog', [], true)
+ 3 APPPATH/Controllers/Admin/Dashboard.php(54): view('admin/dashboard/view_blog', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->viewBlog('5')
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 06:04:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/dashboard/view_blog.php"
+[Method: GET, Route: admin/dashboard/view-blog/5]
+in SYSTEMPATH/Exceptions/FrameworkException.php on line 39.
+ 1 SYSTEMPATH/View/View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/dashboard/view_blog.php')
+ 2 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/dashboard/view_blog', [], true)
+ 3 APPPATH/Controllers/Admin/Dashboard.php(54): view('admin/dashboard/view_blog', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Dashboard->viewBlog('5')
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Dashboard))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 06:05:31 --> Error: Call to undefined function form_open_multipart()
+[Method: GET, Route: admin/my-blogs/create]
+in APPPATH/Views/admin/my_blogs/create.php on line 29.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/my_blogs/create', [], true)
+ 4 APPPATH/Controllers/Admin/MyBlogs.php(52): view('admin/my_blogs/create', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\MyBlogs->create()
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\MyBlogs))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 08:16:35 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: GET, Route: /]
+in APPPATH/Config/Routes.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 08:16:39 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: GET, Route: admin/dashboard]
+in APPPATH/Config/Routes.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 08:16:48 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: GET, Route: admin/dashboard]
+in APPPATH/Config/Routes.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(821): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH/CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-05 08:16:58 --> ParseError: syntax error, unexpected token "/", expecting end of file
+[Method: CLI, Route: serve]
+in APPPATH/Config/Routes.php on line 12.
+ 1 SYSTEMPATH/CLI/Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+ 3 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 4 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))

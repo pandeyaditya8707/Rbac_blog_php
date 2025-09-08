@@ -1,0 +1,284 @@
+ERROR - 2025-09-02 11:05:30 --> mysqli_sql_exception: Referencing column 'author_id' and referenced column 'id' in foreign key constraint 'blogs_author_id_foreign' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('CREATE TABLE `b...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `b...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `b...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `b...')
+#4 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-02-110000_CreateAdditionalTables.php(109): CodeIgniter\Database\Forge->createTable('blogs')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\CreateAdditionalTables->up()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-09-02 11:06:47 --> mysqli_sql_exception: Table 'categories' already exists in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('CREATE TABLE `c...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `c...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `c...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `c...')
+#4 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-02-110000_CreateAdditionalTables.php(46): CodeIgniter\Database\Forge->createTable('categories')
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\CreateAdditionalTables->up()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-09-02 11:07:49 --> mysqli_sql_exception: Referencing column 'category_id' and referenced column 'id' in foreign key constraint 'blogs_category_id_foreign' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('ALTER TABLE blo...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE blo...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE blo...')
+#3 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-02-110000_CreateAdditionalTables.php(111): CodeIgniter\Database\BaseConnection->query('ALTER TABLE blo...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\CreateAdditionalTables->up()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-02 11:10:04 --> mysqli_sql_exception: Referencing column 'category_id' and referenced column 'id' in foreign key constraint 'blogs_category_id_foreign' are incompatible. in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('ALTER TABLE blo...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('ALTER TABLE blo...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('ALTER TABLE blo...')
+#3 /Users/adityapandey/rbac_3/app/Database/Migrations/2025-01-02-110000_CreateAdditionalTables.php(231): CodeIgniter\Database\BaseConnection->query('ALTER TABLE blo...')
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(876): App\Database\Migrations\CreateAdditionalTables->up()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-02 11:18:20 --> mysqli_sql_exception: Cannot truncate a table referenced in a foreign key constraint (`rbac_db`.`role_permissions`, CONSTRAINT `role_permissions_ibfk_2`) in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('TRUNCATE `permi...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('TRUNCATE `permi...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('TRUNCATE `permi...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2773): CodeIgniter\Database\BaseConnection->query('TRUNCATE `permi...', NULL, false)
+#4 /Users/adityapandey/rbac_3/app/Database/Seeds/RbacSeeder.php(16): CodeIgniter\Database\BaseBuilder->truncate()
+#5 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/Seeder.php(149): App\Database\Seeds\RbacSeeder->run()
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run(Array)
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-09-02 11:22:09 --> mysqli_sql_exception: Unknown column 'created_at' in 'field list' in /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `ro...', 0)
+#1 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ro...')
+#2 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ro...')
+#3 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1841): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ro...', NULL, false)
+#4 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(2230): CodeIgniter\Database\BaseBuilder->batchExecute('_insertBatch', 100)
+#5 /Users/adityapandey/rbac_3/app/Database/Seeds/RbacSeeder.php(37): CodeIgniter\Database\BaseBuilder->insertBatch(Array)
+#6 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Database/Seeder.php(149): App\Database\Seeds\RbacSeeder->run()
+#7 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Se...')
+#8 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run(Array)
+#9 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#10 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /Users/adityapandey/rbac_3/vendor/codeigniter4/framework/system/Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 /Users/adityapandey/rbac_3/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-09-02 11:41:58 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:01 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:03 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolesWithPermissions
+[Method: GET, Route: admin/roles]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Roles.php(26): CodeIgniter\Model->__call('getRolesWithPermissions', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Roles->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Roles))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:40 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:42 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolesWithPermissions
+[Method: GET, Route: admin/roles]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Roles.php(26): CodeIgniter\Model->__call('getRolesWithPermissions', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Roles->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Roles))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:44 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:47 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/blogs/edit/5]
+in APPPATH/Views/admin/blogs/edit.php on line 121.
+ 1 APPPATH/Views/admin/blogs/edit.php(121): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', '/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php', 121)
+ 2 SYSTEMPATH/View/View.php(226): include('/Users/adityapandey/rbac_3/app/Views/admin/blogs/edit.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('admin/blogs/edit', [], true)
+ 5 APPPATH/Controllers/Admin/Blogs.php(104): view('admin/blogs/edit', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->edit('5')
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:49 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:51 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:42:59 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:43:01 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\RoleModel::getRolesWithPermissions
+[Method: GET, Route: admin/roles]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Roles.php(26): CodeIgniter\Model->__call('getRolesWithPermissions', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Roles->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Roles))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:43:02 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:43:31 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 11:43:33 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 12:34:51 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 12:34:53 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\UserModel::getUsersWithRoles
+[Method: GET, Route: admin/users]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Users.php(26): CodeIgniter\Model->__call('getUsersWithRoles', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Users->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Users))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
+CRITICAL - 2025-09-02 12:35:07 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\BlogModel::getBlogsWithDetails
+[Method: GET, Route: admin/blogs]
+in SYSTEMPATH/Model.php on line 927.
+ 1 APPPATH/Controllers/Admin/Blogs.php(29): CodeIgniter\Model->__call('getBlogsWithDetails', [])
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Admin\Blogs->index()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blogs))
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/Users/adityapandey/rbac_3/public/index.php')
